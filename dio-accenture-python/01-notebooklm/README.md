@@ -112,7 +112,10 @@ Essa pergunta foi um teste, porque o assunto não está nas fontes. O notebook r
 ## Materiais
 
 - [Mapa mental](materiais/mapa-mental.png)
+- [Slides](materiais/slides.pdf)
 - [Quiz e glossário](materiais/quiz-e-glossario.md)
+
+Duas ressalvas sobre os slides: no 3, `fillna(0)` só serve quando zero faz sentido naquela coluna. No 6, "tipagem estatística" é um erro do gerador, e o que o pandera checa ali é o tipo de cada coluna.
 
 ## O que ficou de aprendizado
 
